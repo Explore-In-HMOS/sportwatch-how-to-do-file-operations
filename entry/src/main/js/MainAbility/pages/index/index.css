@@ -1,0 +1,254 @@
+.main-stack {
+    width: 100%;
+    height: 100%;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    padding: 15px;
+    background-color: #222831;
+}
+
+.toast-container {
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: flex-start;
+    justify-content: center;
+    align-items: center;
+    background-color: #40dfd0b8;
+}
+
+.toast-message {
+    width: 95%;
+    height: 35%;
+    flex-direction: column;
+    background-color: #948979;
+    border-radius: 8px;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border-width: 2px;
+    border-color: #DFD0B8;
+}
+
+.toast-text {
+    width: 100%;
+    font-size: 20px;
+    color: #222831;
+    text-align: center;
+    line-height: 26px;
+}
+
+.toast-button {
+    width: 100%;
+    height: 24px;
+    font-size: 20px;
+    color: #222831;
+    text-align: center;
+    line-height: 26px;
+}
+
+.app-title {
+    width: 100%;
+    height: 80px;
+    font-size: 22px;
+    text-align: center;
+    color: #DFD0B8;
+}
+
+.info-text {
+    width: 400px;
+    height: 60px;
+    justify-content: center;
+    align-items: center;
+    border-width: 1px;
+    border-color: #948979;
+    border-radius: 4px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-bottom: 8px;
+    font-size: 20px;
+    color: #DFD0B8;
+    background-color: #222831;
+    font-size: 20px;
+    color: #DFD0B8;
+    line-height: 24px;
+    text-align: center;
+}
+
+
+.section-title {
+    width: 100%;
+    height: 45px;
+    font-size: 28px;
+    color: #DFD0B8;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding-left: 8px;
+    line-height: 35px;
+}
+
+.list {
+    width: 100%;
+    height: 80%;
+    background-color: #222831;
+}
+
+.list-item-title-container {
+    width: 100%;
+    height: 60px;
+}
+
+.top {
+    margin-top: 35px;
+}
+
+.operation-card {
+    width: 424px;
+    height: 240px;
+    flex-direction: column;
+    background-color: #393E46;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.operation-card-s {
+    width: 424px;
+    height: 180px;
+    flex-direction: column;
+    background-color: #393E46;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.operation-card-l {
+    width: 424px;
+    height: 290px;
+    flex-direction: column;
+    background-color: #393E46;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.operation-name {
+    width: 100%;
+    height: 25px;
+    font-size: 20px;
+    color: #DFD0B8;
+    margin-bottom: 8px;
+    line-height: 25px;
+}
+
+.input-field {
+    width: 400px;
+    height: 40px;
+    justify-content: center;
+    align-items: center;
+    border-width: 1px;
+    border-color: #948979;
+    border-radius: 4px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-bottom: 8px;
+    font-size: 20px;
+    color: #DFD0B8;
+    background-color: #222831;
+}
+
+.input-textarea {
+    width: 400px;
+    height: 80px;
+    border-width: 1px;
+    border-color: #948979;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 8px;
+    font-size: 20px;
+    color: #DFD0B8;
+    background-color: #222831;
+}
+
+.checkbox-row {
+    width: 100%;
+    height: 45px;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.checkbox-label {
+    width: 100%;
+    height: 25px;
+    font-size: 24px;
+    color: #DFD0B8;
+    margin-left: 6px;
+    line-height: 25px;
+}
+
+.button {
+    width: 400px;
+    height: 40px;
+    background-color: #948979;
+    border-radius: 4px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.button {
+    width: 400px;
+    height: 40px;
+    background-color: #948979;
+    border-radius: 4px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.button-danger {
+    width: 400px;
+    height: 40px;
+    background-color: #941f1f;
+    border-radius: 4px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+    border-width: 1px;
+    border-color: #948979;
+}
+
+.button-text {
+    width: 100%;
+    height: 24px;
+    font-size: 20px;
+    color: #DFD0B8;
+    line-height: 24px;
+    text-align: center;
+}
+
+.output-box {
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background-color: #222831;
+    border-radius: 8px;
+    padding: 12px;
+    margin-top: 8px;
+    border-width: 1px;
+    border-color: #948979;
+}
+
+.output-text {
+    width: 100%;
+    height: 100%;
+    font-size: 13px;
+    color: #DFD0B8;
+    line-height: 18px;
+}

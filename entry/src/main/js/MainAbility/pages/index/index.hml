@@ -1,0 +1,124 @@
+<stack class="main-stack" onswipe="closeApp">
+    <div class="container">
+        <text class="app-title">File Operations\n Reference App</text>
+        <list class="list">
+            <list-item class="list-item-title-container top">
+                <text class="section-title">File Management</text>
+            </list-item>
+            <list-item class="operation-card">
+                <text class="operation-name">Move File</text>
+                <text class="info-text">Source URI: {{ srcUri }}</text>
+                <text class="info-text">Destination URI: {{ dstUri }}</text>
+                <div class="button" on:click="moveFile">
+                    <text class="button-text">Move</text>
+                </div>
+            </list-item>
+            <list-item class="operation-card">
+                <text class="operation-name">Copy File</text>
+                <text class="info-text">Source URI: {{ copySrcUri }}</text>
+                <text class="info-text">Destination URI: {{ copyDstUri }}</text>
+                <div class="button" on:click="copyFile">
+                    <text class="button-text">Copy</text>
+                </div>
+            </list-item>
+            <list-item class="operation-card-s">
+                <text class="operation-name">Delete File</text>
+                <text class="info-text">File URI: {{ deleteUri }}</text>
+                <div class="button button-danger" on:click="deleteFile">
+                    <text class="button-text">Delete</text>
+                </div>
+            </list-item>
+            <list-item class="list-item-title-container">
+                <text class="section-title">Directory Operations</text>
+            </list-item>
+
+            <list-item class="operation-card-s">
+                <text class="operation-name">List Files</text>
+                <text class="info-text">Directory URI: {{ listUri }}</text>
+                <div class="button" on:click="listFiles">
+                    <text class="button-text">List Files</text>
+                </div>
+            </list-item>
+            <list-item class="operation-card">
+                <text class="operation-name">Get File Info</text>
+                <text class="info-text">File URI: {{ getUri }}</text>
+                <div class="checkbox-row">
+                    <input type="checkbox" checked="{{ recursive }}" on:change="toggleRecursive"></input>
+                    <text class="checkbox-label">Recursive</text>
+                </div>
+                <div class="button" on:click="getFileInfo">
+                    <text class="button-text">Get Info</text>
+                </div>
+            </list-item>
+            <list-item class="operation-card">
+                <text class="operation-name">Check Access</text>
+                <text class="info-text">File/Dir URI: {{ accessUri }}</text>
+                <div class="button" on:click="checkAccess">
+                    <text class="button-text">Check Access</text>
+                </div>
+            </list-item>
+            <list-item class="operation-card">
+                <text class="operation-name">Create Directory</text>
+                <text class="info-text">Directory URI: {{ mkdirUri }}</text>
+                <div class="checkbox-row">
+                    <input type="checkbox" checked="{{ mkdirRecursive }}" on:change="toggleMkdirRecursive"></input>
+                    <text class="checkbox-label">Recursive</text>
+                </div>
+                <div class="button" on:click="makeDirectory">
+                    <text class="button-text">Create Directory</text>
+                </div>
+            </list-item>
+            <list-item class="operation-card">
+                <text class="operation-name">Remove Directory</text>
+                <text class="info-text">Directory URI: {{ rmdirUri }}</text>
+                <div class="checkbox-row">
+                    <input type="checkbox" checked="{{ rmdirRecursive }}" on:change="toggleRmdirRecursive"></input>
+                    <text class="checkbox-label">Recursive</text>
+                </div>
+                <div class="button button-danger" on:click="removeDirectory">
+                    <text class="button-text">Remove Directory</text>
+                </div>
+            </list-item>
+            <list-item class="list-item-title-container">
+                <text class="section-title">Read/Write Operations</text>
+            </list-item>
+            <list-item class="operation-card">
+                <text class="operation-name">Write Text</text>
+                <text class="info-text">File URI: {{ writeTextUri }}</text>
+                <text class="info-text">Text content: {{ textContent }}</text>
+                <div class="checkbox-row">
+                    <input type="checkbox" checked="{{ appendText }}" on:change="toggleAppendText"></input>
+                    <text class="checkbox-label">Append Mode</text>
+                </div>
+                <div class="button" on:click="writeText">
+                    <text class="button-text">Write Text</text>
+                </div>
+            </list-item>
+            <list-item class="operation-card">
+                <text class="operation-name">Read Text</text>
+                <text class="info-text">File URI: {{ readTextUri }}</text>
+                <div class="button" on:click="readText">
+                    <text class="button-text">Read Text</text>
+                </div>
+            </list-item>
+            <list-item class="operation-card">
+                <text class="operation-name">Write Array Buffer</text>
+                <text class="info-text">File URI: {{ writeBufferUri }}</text>
+                <text class="info-text">Position (optional): {{ bufferPosition }}</text>
+                <div class="button" on:click="writeArrayBuffer">
+                    <text class="button-text">Write Buffer</text>
+                </div>
+            </list-item>
+        </list>
+
+    </div>
+
+    <div class="toast-container" show="{{ showToast }}" onclick="closeToast">
+        <div class="toast-message">
+            <text class="toast-text">{{ toastMessage }}</text>
+            <div class="button" style="font-size: 32px; margin-top: 20px;" on:click="closeToast">
+                <text class="toast-text">OK, Close</text>
+            </div>
+        </div>
+    </div>
+</stack>
