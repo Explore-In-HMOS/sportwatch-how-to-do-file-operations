@@ -111,11 +111,11 @@ export default {
             srcUri: this.srcUri,
             dstUri: this.dstUri,
             success: (uri) => {
-                this.outputMessage = 'Move success! URI: ' + uri;
+                this.outputMessage = `Move success! URI: ${uri}`;
                 this.showToastMessage('File moved successfully!', 'toast-success');
             },
             fail: (data, code) => {
-                this.outputMessage = 'Move failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Move failed! Code: ${code} , Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
             }
         });
@@ -126,11 +126,11 @@ export default {
             srcUri: this.copySrcUri,
             dstUri: this.copyDstUri,
             success: (uri) => {
-                this.outputMessage = 'Copy success! URI: ' + uri;
+                this.outputMessage = `Copy success! URI: ${uri}`;
                 this.showToastMessage(this.outputMessage, 'toast-success');
             },
             fail: (data, code) => {
-                this.outputMessage = 'Copy failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Copy failed! Code: ${code}, Data: '${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
             }
         });
@@ -144,7 +144,7 @@ export default {
                 this.showToastMessage(this.outputMessage, 'toast-success');
             },
             fail: (data, code) => {
-                this.outputMessage = 'Delete failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Delete failed! Code: ${code} , Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
 
             }
@@ -155,12 +155,12 @@ export default {
         file.list({
             uri: this.listUri,
             success: (data) => {
-                this.outputMessage = 'Files: ' + JSON.stringify(data);
+                this.outputMessage = `Files: ${JSON.stringify(data)}`;
                 this.showToastMessage(this.outputMessage, 'toast-success');
 
             },
             fail: (data, code) => {
-                this.outputMessage = 'List failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `List failed! Code: ${code} , Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
             }
         });
@@ -171,11 +171,11 @@ export default {
             uri: this.getUri,
             recursive: this.recursive,
             success: (data) => {
-                this.outputMessage = 'File Info: ' + JSON.stringify(data);
+                this.outputMessage = `File Info: ${JSON.stringify(data)}`;
                 this.showToastMessage(this.outputMessage, 'toast-success');
             },
             fail: (data, code) => {
-                this.outputMessage = 'Get failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Get failed! Code: ${code}, Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
             }
         });
@@ -190,7 +190,7 @@ export default {
 
             },
             fail: (data, code) => {
-                this.outputMessage = 'Access failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Access failed! Code: ${code}, Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
 
             }
@@ -207,7 +207,7 @@ export default {
 
             },
             fail: (data, code) => {
-                this.outputMessage = 'Mkdir failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Mkdir failed! Code: ${code} Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
 
             }
@@ -223,7 +223,7 @@ export default {
                 this.showToastMessage(this.outputMessage, 'toast-success');
             },
             fail: (data, code) => {
-                this.outputMessage = 'Rmdir failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Rmdir failed! Code: ${code}, Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
 
             }
@@ -240,7 +240,7 @@ export default {
                 this.showToastMessage(this.outputMessage, 'toast-success');
             },
             fail: (data, code) => {
-                this.outputMessage = 'Write text failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Write text failed! Code: ${code}, Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
 
             }
@@ -251,11 +251,11 @@ export default {
         file.readText({
             uri: this.readTextUri,
             success: (data) => {
-                this.outputMessage = 'Text read: ' + data.text;
+                this.outputMessage = `Text read: ${data.text}`;
                 this.showToastMessage(this.outputMessage, 'toast-success');
             },
             fail: (data, code) => {
-                this.outputMessage = 'Read text failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Read text failed! Code: ${code}, Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
             }
         });
@@ -271,7 +271,7 @@ export default {
                 this.showToastMessage(this.outputMessage, 'toast-success');
             },
             fail: (data, code) => {
-                this.outputMessage = 'Write buffer failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Write buffer failed! Code: ${code}, Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
 
             }
@@ -284,17 +284,17 @@ export default {
             position: this.readPosition,
             length: this.readLength,
             success: (data) => {
-                this.outputMessage = 'Buffer read: ' + data.buffer;
+                this.outputMessage = `Buffer read: ${data.buffer}`;
                 this.showToastMessage(this.outputMessage, 'toast-success');
             },
             fail: (data, code) => {
-                this.outputMessage = 'Read buffer failed! Code: ' + code + ', Data: ' + data;
+                this.outputMessage = `Read buffer failed! Code: ${code}, Data: ${data}`;
                 this.showToastMessage(this.outputMessage, 'toast-error');
             }
         });
     },
     appClose(e) {
-        if (e.direction == 'right') {
+        if (e.direction === 'right') {
             app.terminate();
         }
     }

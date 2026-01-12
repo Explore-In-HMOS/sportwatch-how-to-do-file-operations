@@ -1,10 +1,13 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
 
 # Lite Wearable File Operations ReferenceApp
-This HarmonyOS LiteWearable application demonstrates file and directory operations using the `@system.file` module. 
-It provides a user-friendly interface to perform common file system tasks such as moving, copying, deleting, reading, and writing files, as well as creating and removing directories.
+
+This HarmonyOS LiteWearable application demonstrates file and directory operations using the `@system.file` module.
+It provides a user-friendly interface to perform common file system tasks such as moving, copying, deleting, reading,
+and writing files, as well as creating and removing directories.
 
 # Preview
+
 <div>
     <img src="screenshots/preview_01.png" width="24%"/>
     <img src="screenshots/preview_02.png" width="24%"/>
@@ -13,6 +16,7 @@ It provides a user-friendly interface to perform common file system tasks such a
 </div>
 
 # Use Cases
+
 - Move, copy, and delete files
 - Create and remove directories (with recursive options)
 - Read and write text and binary (array buffer) data
@@ -28,10 +32,11 @@ It provides a user-friendly interface to perform common file system tasks such a
 - **Language**: JavaScript (HarmonyOS LiteWearable)
 - **IDE**: Huawei DevEco Studio 5.1.1.840
 - **APIs Used**:
-    - `@system.file`
-    - `@system.app`
+    - [`@system.file`](https://developer.huawei.com/consumer/en/doc/harmonyos-references/js-apis-system-storage)
+    - [`@system.app`](https://developer.huawei.com/consumer/en/doc/harmonyos-references/js-apis-system-app)
 
 ## Diagrams - Process
+
 1. On launch, the app initializes the file system with test files and directories.
 2. Users can perform operations via the UI:
     - File operations: move, copy, delete
@@ -39,6 +44,8 @@ It provides a user-friendly interface to perform common file system tasks such a
     - File info and access checks
     - Text and buffer read/write
 3. Each action triggers a toast message with the result.
+
+# Directory Structure
 
 ```
 └───MainAbility
@@ -51,18 +58,17 @@ It provides a user-friendly interface to perform common file system tasks such a
     │           index.js
 ```
 
-
 # Constraints and Restrictions
+
 ## Supported Devices
+
 - Huawei Sport (Lite) Watch GT 4/5/6
 - Huawei Sport (Lite) GT4/5 Pro
 - Huawei Sport (Lite) Fit 3/4
 - Huawei Sport (Lite) D2
 - Huawei Sport (Lite) Ultimate
 
-# Documentation
-- [File store](https://developer.huawei.com/consumer/en/doc/harmonyos-references/js-apis-system-storage)
+# LICENSE
 
-# License
-**Lite Wearable File Operations ReferenceApp** is released under the MIT License.  
-See the [LICENSE](/LICENSE) file for details.
+**Lite Wearable File Operations ReferenceApp** is distributed under the terms of the MIT License. See
+the [LICENSE](LICENSE) file for more information.
