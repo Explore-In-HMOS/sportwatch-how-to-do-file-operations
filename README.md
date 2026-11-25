@@ -1,8 +1,8 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 
-# Lite Wearable File Operations ReferenceApp
+# SportWatch File Operations ReferenceApp
 
-This HarmonyOS LiteWearable application demonstrates file and directory operations using the `@system.file` module.
+This HarmonyOS SportWatch application demonstrates file and directory operations using the `@system.file` module.
 It provides a user-friendly interface to perform common file system tasks such as moving, copying, deleting, reading,
 and writing files, as well as creating and removing directories.
 
@@ -29,7 +29,7 @@ and writing files, as well as creating and removing directories.
 
 ## Stack
 
-- **Language**: JavaScript (HarmonyOS LiteWearable)
+- **Language**: JavaScript (HarmonyOS SportWatch)
 - **IDE**: Huawei DevEco Studio 5.1.1.840
 - **APIs Used**:
     - [`@system.file`](https://developer.huawei.com/consumer/en/doc/harmonyos-references/js-apis-system-storage)
@@ -70,5 +70,5 @@ and writing files, as well as creating and removing directories.
 
 # LICENSE
 
-**Lite Wearable File Operations ReferenceApp** is distributed under the terms of the MIT License. See
+**SportWatch File Operations ReferenceApp** is distributed under the terms of the MIT License. See
 the [LICENSE](LICENSE) file for more information.
